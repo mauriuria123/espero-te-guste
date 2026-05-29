@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hay algo que quería mostrarte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Pantalla de carga -->
+  <div id="pantallaCarga" class="pantalla-carga">
+    <div class="carga-contenido">
+      <div class="spinner"></div>
+      <h2>Iniciando algo especial...</h2>
+      <p>Cargando lo que te hace especial, gustos y un par de intenciones bonitas.</p>
+    </div>
+  </div>
+
+  <main class="contenedor oculto" id="contenidoPrincipal">
+    <section class="hero">
+      <h1>No pense que una noche cualquiera pudiera volverse un bonito recuerdo</h1>
+      <p>Desde ese dia, hablar con tigo dejo de sentirse casual.</p>
+      <button id="btnInicio">Quiero mostrarte algo...</button>
+    </section>
+
+    <section class="progreso-box">
+      <div class="progreso-header">
+        <span class="progreso-titulo">Recuerdos descubiertos</span>
+        <span class="progreso-texto" id="progresoTexto">0 de 4</span>
+      </div>
+
+      <div class="progreso-barra-fondo">
+        <div class="progreso-barra" id="progresoBarra"></div>
+      </div>
+
+      <p class="progreso-subtexto" id="progresoSubtexto">
+        Abre las 4 tarjetas para desbloquear la última parte.
+      </p>
+    </section>
+
+    <section class="tarjetas" id="tarjetas">
+      <div class="tarjeta" data-tipo="oreo">
+        <div class="icono">🍪</div>
+        <h2>Oreo</h2>
+        <p>Tu lado mas dulce</p>
+      </div>
+
+      <div class="tarjeta" data-tipo="milanesa">
+        <div class="icono">🍗</div>
+        <h2>Milanesa de pollo</h2>
+        <p>Lo simple tambien se vuelve favorito</p>
+      </div>
+
+      <div class="tarjeta" data-tipo="pastas">
+        <div class="icono">🍝</div>
+        <h2>Pastas</h2>
+        <p>De esos planes que deseas repetir</p>
+      </div>
+
+      <div class="tarjeta" data-tipo="mantra">
+        <div class="icono">🌙</div>
+        <h2>La noche inesperada</h2>
+        <p>Donde empezó todo</p>
+      </div>
+    </section>
+
+    <section class="seccion-final oculta" id="seccionFinal">
+      <div class="final-card">
+        <span class="etiqueta-final">Llegaste a la parte mas importante</span>
+        <h2>Hay algo más que quería decirte...</h2>
+        <p>
+           Si llegaste hasta aquí, ya viste algunas de las pequeñas cosas las cuales confiaste en mi.
+  Pero todavía falta la parte más honesta.
+        </p>
+        <button id="btnAbrirFinal">Abrir esta parte</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal principal -->
+  <div class="overlay" id="overlay">
+    <div class="modal" id="modal">
+      <button class="btn-cerrar" id="btnCerrar">← Atrás</button>
+      <div class="modal-icono" id="modalIcono">🍪</div>
+      <h3 id="tituloMensaje">Título</h3>
+      <p id="textoMensaje"></p>
+    </div>
+  </div>
+
+  <!-- Modal final -->
+  <div class="overlay overlay-final" id="overlayFinal">
+    <div class="modal modal-final">
+      <button class="btn-cerrar" id="btnCerrarFinal">← Atrás</button>
+      <div class="modal-icono">✨</div>
+      <h3>Lo que de verdad quería decirte</h3>
+      <p>
+        Hice esto porque quería darte algo distinto, algo hecho por mí y pensado especialmente en ti.
+Desde que te conocí aquella noche, empecé a verte de una manera bonita y diferente, como de esas personas que llegan sin avisar y poco a poco se vuelven importantes.
+      </p>
+      <p>
+        Entre tus gustos, nuestras conversaciones, los momentos compartidos y hasta esas llamadas en las que el sueño te vence, fui entendiendo que valoro mucho más que solo hablar contigo. Me gusta escucharte, prestarte atención y estar presente de una forma serena, porque contigo todo se siente natural y bonito.
+      </p>
+      <p>
+        Tal vez esto no sea perfecto, Liz, pero es completamente sincero.
+No quise hacer algo apresurado ni demasiado evidente, solo dejarte un detalle que hablara un poco de lo importante que te has vuelto para mí.
+      </p>
+    </div>
+  </div>
+
+  <!-- Desbloqueo especial -->
+  <div class="desbloqueo-overlay" id="desbloqueoOverlay">
+    <div class="desbloqueo-card">
+      <div class="desbloqueo-icono">✨</div>
+      <h3>Desbloqueaste la última parte</h3>
+      <p>Ya viste los 4 recuerdos. Ahora viene algo más especial.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
